@@ -1,1 +1,1 @@
-export default {output:"export",trailingSlash:true,images:{unoptimized:true}};
+export default {trailingSlash:true,images:{unoptimized:true}};
