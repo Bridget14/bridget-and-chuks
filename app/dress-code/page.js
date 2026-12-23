@@ -1,3 +1,2 @@
-import Wedding from '../Wedding';
-export const metadata={title:'The colour story | Bridget & Chuck'};
-export default function Page(){return <Wedding page="palette"/>}
+import { redirect } from 'next/navigation';
+export default function Page(){redirect('/#guest-colours')}

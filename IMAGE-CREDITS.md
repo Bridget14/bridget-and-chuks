@@ -10,3 +10,6 @@ Product photographs are included for the wedding gift preview. No affiliation or
 - Floral gift envelope photograph: [Gardencentrum](https://gardencentrum.hu/ajandekutalvany-5000-ft-ertekben)
 - Hero bouquet: AI-generated artwork created for this website.
 - Couple photographs: user-provided.
+
+
+BC2027 update: New pre-wedding photographs supplied by the couple, retaining photographer watermarks. Floral background generated for this website. Cash gift banknote illustration created for this site. Product reference images: https://oristech.com.ng/wp-content/uploads/2022/05/HSU-12TESN.jpg ; https://buchymix.com.ng/cdn/shop/files/EP4A0004.png ; https://cdn-img.oraimo.com/MA/2025/12/11/2.jpg . Product photos are illustrative; prices and requested specifications supplied by the couple.
