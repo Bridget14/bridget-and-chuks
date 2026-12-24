@@ -75,3 +75,5 @@ header{position:relative;z-index:20;max-width:1440px;margin:auto;height:98px;pad
 @media(max-width:600px){.slider-dots{display:none}.slider-controls{justify-content:space-between}.slider-arrows>span{display:inline;font-size:11px;margin-right:12px}.slider-arrows button{width:44px;height:44px}}
 
 .payment-test-notice,.payment-result{border:1px solid var(--gold);background:#f0e4ce;padding:22px;margin:0 0 30px;font-size:14px}.payment-test-notice p,.payment-result p{margin:8px 0 0}.payment-result{background:#e4ebd9}.payment-result .button{margin-top:20px}
+
+.gift-form{scroll-margin-top:100px}
