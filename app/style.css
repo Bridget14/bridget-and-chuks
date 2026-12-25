@@ -83,12 +83,27 @@ header{position:relative;z-index:20;max-width:1440px;margin:auto;height:98px;pad
 .gift-card{color:var(--ink)}.gift-card-actions{display:flex;flex-direction:column;gap:8px;margin:8px 22px 0}.gift-card-actions .button{font-size:11px;padding:14px 12px;min-height:46px}.gift-contribute{background:none;border:1px solid var(--gold);border-radius:3px;padding:13px 9px;min-height:46px;color:var(--ink);font-size:11px}.gift-contribute:hover{background:#e9dfcd}.gift-choice-note{font-size:12px;margin:14px 0;color:#776951}.gift-modal input[readonly]{background:#e6e9dd;color:#46543a}@media(max-width:600px){.gift-card-actions .button,.gift-contribute{font-size:12px}}
 
 /* Give the gift action a distinct, consistent treatment on desktop and mobile. */
-.menu-ctas .gift-cta,.mobile-ctas>a:first-child{background:var(--gold);color:var(--ink);border-color:#8a704b;font-weight:500;transition:background .2s,border-color .2s}
-.menu-ctas .gift-cta:hover,.mobile-ctas>a:first-child:hover{background:#d8bd94;border-color:#6f593a}
-.menu-ctas .gift-cta:focus-visible,.mobile-ctas>a:first-child:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.menu-ctas .gift-cta,.mobile-ctas>a:first-child,.gift-button{background:var(--gold);color:var(--ink);border-color:#8a704b;font-weight:500;transition:background .2s,border-color .2s}
+.menu-ctas .gift-cta:hover,.mobile-ctas>a:first-child:hover,.gift-button:hover{background:#d8bd94;border-color:#6f593a}
+.menu-ctas .gift-cta:focus-visible,.mobile-ctas>a:first-child:focus-visible,.gift-button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 
 /* Improve field visibility and small-screen navigation readability. */
 .rsvp input,.rsvp select,.rsvp textarea,.gift-modal input{border-color:#7d856d}
 .rsvp input::placeholder,.rsvp textarea::placeholder,.gift-modal input::placeholder{color:#6c7063;opacity:1}
 @media(max-width:800px){.mobile-ctas a,.menu{font-size:12px}.mobile-ctas a{display:inline-flex;align-items:center;justify-content:center}.menu{min-width:48px}}
 @media(max-width:360px){.mobile-ctas a{padding-left:8px;padding-right:8px}.mobile-ctas{margin-right:7px}.menu{min-width:44px}}
+
+.hero-actions{width:100%;max-width:335px}.hero-actions .button{width:100%;font-size:13px}
+.home-links>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gift-image-5 img{width:100%;height:100%;object-fit:contain;mix-blend-mode:normal}
+@media(max-width:600px){.home-links>div{grid-template-columns:1fr}}
+
+/* Keep licensed cash photographs intact; decorate them as separate photo tiles. */
+.cash-artwork{position:relative;width:100%;height:100%;isolation:isolate}
+.cash-artwork .cash-photo{position:absolute;width:66%;height:67%;object-fit:contain;background:#141820;border:5px solid #fffaf1;border-radius:3px;box-shadow:0 7px 16px #34453735;mix-blend-mode:normal}
+.cash-artwork .cash-photo-naira{left:5%;top:15%;transform:rotate(-8deg)}
+.cash-artwork .cash-photo-pounds{right:4%;bottom:6%;transform:rotate(7deg)}
+.cash-artwork .cash-ornament{position:absolute;right:-2%;bottom:-9%;width:39%;height:64%;object-fit:contain;mix-blend-mode:normal;pointer-events:none;z-index:2}
+.gift-modal-summary .cash-artwork-compact{width:78px;height:78px;flex:0 0 78px}
+.cash-artwork-compact .cash-photo{border-width:2px;box-shadow:0 2px 5px #34453725}
+@media(max-width:600px){.gift-modal-summary .cash-artwork-compact{width:64px;height:64px;flex-basis:64px}}

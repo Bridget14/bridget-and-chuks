@@ -1,0 +1,11 @@
+Cash gift photo sources
+
+Naira: Sunday Abegunde, Unsplash
+https://unsplash.com/photos/a-bunch-of-money-sitting-on-top-of-a-table-Weq0hkP8L74
+Licence: https://unsplash.com/license
+
+Pounds: Suzy Hazelwood, Pexels
+https://www.pexels.com/photo/bank-notes-1791583/
+Licence: https://www.pexels.com/license/
+
+Accessed 2026-12-25. Photos resized and converted to WebP; displayed as separate rotated photo tiles. Banknote designs were not generated or retouched. Flowers and ribbon are a separately generated decorative asset.

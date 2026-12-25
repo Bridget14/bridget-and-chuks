@@ -1,3 +1,2 @@
-import Wedding from '../Wedding';
-export const metadata={title:'The wedding party | Bridget & Chuks'};
-export default function Page(){return <Wedding page="party"/>}
+import {redirect} from 'next/navigation';
+export default function Page(){redirect('/');}
