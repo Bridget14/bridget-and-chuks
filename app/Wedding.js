@@ -9,7 +9,7 @@ const gifts=[
  ['/media/gift-ac.webp','Haier Thermocool 1.5HP Split Air Conditioner','Comfort for our life together',577755],
  ['/media/gift-blender.webp','Buchymix Classic 3-in-1 Turbocrush Blender','3 litres · 2200W · BX250 · Black',355999],
  ['/media/gift-airfryer.webp','Oraimo NutriFry Duo AirFryer','8 litres · 2800W',250000],
- ['/media/cash-naira-photo.webp','Cash gift','Give any amount, with love · Payments in naira',null]
+ ['/media/cash-naira-photo.webp','Cash Gift','Give any amount, with love · Payments in naira',null]
 ];
 const naira=value=>'₦'+value.toLocaleString('en-NG',{maximumFractionDigits:2});
 const giftDisplayOrder=[5,0,1,2,3,4]; // Display order only: retain the existing payment IDs.
